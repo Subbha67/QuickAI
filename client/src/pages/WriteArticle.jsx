@@ -41,6 +41,7 @@ const WriteArticle = () => {
     } catch (error) {
       toast.error(error.message)
     }
+    setLoading(false)
   }
 
   return (
